@@ -8,7 +8,7 @@ const nextConfig: NextConfig = {
   // If deploying to https://username.github.io/nthlevelai/
   // set basePath to "/nthlevelai". For a custom domain (nthlevelai.com)
   // leave this commented out.
-  // basePath: "/nthlevelai",
+  basePath: "/nthlevelai",
 
   // Required for static export with next/image
   images: {

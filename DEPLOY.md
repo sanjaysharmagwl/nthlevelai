@@ -39,11 +39,12 @@ Replace `YOUR_USERNAME` with your GitHub username.
 Wait ~2 minutes. Your site will be live at:
 `https://YOUR_USERNAME.github.io/nthlevelai/`
 
-> **Important**: If deploying to a subdirectory (not a custom domain), uncomment the `basePath` line in `next.config.ts`:
-> ```ts
-> basePath: "/nthlevelai",
-> ```
-> Then push again.
+> **Important (base path config)**  
+> This project reads `NEXT_BASE_PATH` at build time:
+> - Custom domain at root (`https://nthlevelai.com/`): leave `NEXT_BASE_PATH` empty
+> - GitHub Pages repo subpath (`https://YOUR_USERNAME.github.io/nthlevelai/`): set `NEXT_BASE_PATH=/nthlevelai`
+>
+> Set it in GitHub: **Settings → Secrets and variables → Actions → Variables**.
 
 ---
 
@@ -61,7 +62,7 @@ Wait ~2 minutes. Your site will be live at:
 
 2. In GitHub → Settings → Pages → Custom domain: type `nthlevelai.com`
 3. Check **Enforce HTTPS**
-4. Leave `basePath` in `next.config.ts` **commented out** for a custom domain
+4. Make sure `NEXT_BASE_PATH` is empty for custom-domain root hosting
 
 DNS changes take 10–60 minutes to propagate.
 

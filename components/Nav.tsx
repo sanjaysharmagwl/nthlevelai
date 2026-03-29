@@ -7,6 +7,7 @@ import styles from "./Nav.module.css";
 
 export default function Nav() {
   const pathname = usePathname();
+  const normalizedPath = pathname.replace(/^\/nthlevelai(?=\/|$)/, "") || "/";
 
   const links = [
     { href: "/", label: "Home" },
@@ -26,7 +27,7 @@ export default function Nav() {
           <Link
             key={l.href}
             href={l.href}
-            className={`${styles.link} ${pathname === l.href ? styles.active : ""}`}
+            className={`${styles.link} ${normalizedPath === l.href ? styles.active : ""}`}
           >
             {l.label}
           </Link>

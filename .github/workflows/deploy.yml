@@ -19,6 +19,11 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    env:
+      # Optional:
+      # - Leave empty for custom domains at root (https://example.com/)
+      # - Set to "/repo-name" for subpath hosting (https://username.github.io/repo-name/)
+      NEXT_BASE_PATH: ${{ vars.NEXT_BASE_PATH }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4

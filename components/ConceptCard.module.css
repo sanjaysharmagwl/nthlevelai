@@ -1,0 +1,133 @@
+/* ── GRID VARIANT ──────────────────────────── */
+.grid {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 18px 20px;
+  display: block;
+  transition: border-color 0.2s, transform 0.2s, box-shadow 0.2s;
+  cursor: pointer;
+}
+.grid:hover {
+  border-color: var(--border2);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+}
+
+.gridIcon { font-size: 24px; margin-bottom: 8px; display: block; }
+
+.gridDot {
+  display: inline-block;
+  width: 8px; height: 8px;
+  border-radius: 50%;
+  margin-right: 6px;
+  vertical-align: middle;
+}
+
+.gridTierLabel {
+  font-size: 10px;
+  color: var(--muted);
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.gridTitle {
+  font-size: 15px; font-weight: 700;
+  color: var(--cream); margin: 6px 0 4px;
+  line-height: 1.3;
+}
+
+.gridSub {
+  font-size: 12px; color: var(--muted); line-height: 1.4;
+}
+
+.gridChildren {
+  margin-top: 10px;
+  font-size: 11px; font-weight: 600;
+  display: flex; align-items: center; gap: 4px;
+}
+
+/* ── ROW VARIANT ───────────────────────────── */
+.row {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  display: grid;
+  grid-template-columns: 72px 1fr auto;
+  align-items: center;
+  overflow: hidden;
+  transition: border-color 0.22s, transform 0.22s, box-shadow 0.22s;
+}
+.row:hover {
+  border-color: var(--border2);
+  transform: translateX(4px);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.4);
+}
+
+.rowIcon {
+  width: 72px; height: 72px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 28px;
+  border-right: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.02);
+  flex-shrink: 0;
+}
+
+.rowBody { padding: 16px 20px; }
+.rowTitle { font-size: 16px; font-weight: 700; color: var(--cream); margin-bottom: 4px; }
+.rowSub { font-size: 13px; color: var(--muted); line-height: 1.4; }
+.rowMeta { font-size: 11px; font-weight: 600; margin-top: 6px; }
+
+.rowArrow {
+  padding: 0 24px; font-size: 20px;
+  color: var(--dim); transition: color 0.2s;
+}
+.row:hover .rowArrow { color: var(--gold); }
+
+/* ── CHILD VARIANT ─────────────────────────── */
+.child {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 20px;
+  display: block;
+  position: relative;
+  overflow: hidden;
+  transition: border-color 0.22s, transform 0.22s, box-shadow 0.22s;
+}
+.child::after {
+  content: '→';
+  position: absolute; bottom: 16px; right: 16px;
+  font-size: 16px; color: var(--dim);
+  transition: all 0.2s;
+}
+.child:hover {
+  border-color: var(--border2);
+  transform: translateY(-3px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+}
+.child:hover::after { color: var(--gold); transform: translateX(3px); }
+
+.childIcon { font-size: 28px; margin-bottom: 10px; display: block; }
+
+.childTier {
+  font-size: 10px; font-weight: 700;
+  letter-spacing: 0.5px; text-transform: uppercase;
+  margin-bottom: 6px; opacity: 0.8;
+}
+
+.childTitle {
+  font-size: 16px; font-weight: 700;
+  color: var(--cream); margin-bottom: 4px; line-height: 1.3;
+}
+
+.childSub {
+  font-size: 12px; color: var(--muted);
+  line-height: 1.45; padding-bottom: 10px;
+}
+
+.childDepth {
+  font-size: 11px; font-weight: 600; margin-top: 8px;
+}
+.childDepthDim { font-size: 11px; color: var(--dim); margin-top: 8px; }

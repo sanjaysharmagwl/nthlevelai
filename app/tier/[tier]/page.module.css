@@ -1,0 +1,152 @@
+/* ── HERO ────────────────────────────────────── */
+.hero {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 64px 32px 52px;
+  text-align: center;
+}
+
+.bigEmoji {
+  font-size: 64px;
+  display: block;
+  margin-bottom: 16px;
+}
+
+.h1 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(32px, 6vw, 60px);
+  font-weight: 900;
+  line-height: 1.1;
+  color: var(--cream);
+  margin-bottom: 12px;
+}
+.h1 em { font-style: italic; }
+
+.tagline {
+  font-size: 17px;
+  color: var(--muted);
+  margin-bottom: 28px;
+  line-height: 1.6;
+}
+
+/* Tier nav pills */
+.tierNav {
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 32px;
+}
+
+.pill {
+  padding: 6px 14px;
+  border-radius: 20px;
+  border: 1px solid var(--border);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--muted);
+  transition: all 0.18s;
+  white-space: nowrap;
+}
+.pill:hover { border-color: var(--border2); color: var(--cream); }
+.activePill { font-weight: 700; }
+
+/* Stats */
+.stats {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.stat { text-align: center; }
+
+.statVal {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 32px;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.statLabel {
+  font-size: 11px;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  margin-top: 4px;
+}
+
+/* ── SECTION ─────────────────────────────────── */
+.section {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 32px 48px;
+}
+
+.sectionLabel {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.sectionLabel::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--border);
+}
+
+.list {
+  display: grid;
+  gap: 12px;
+}
+
+.empty {
+  text-align: center;
+  padding: 40px;
+  color: var(--muted);
+  font-style: italic;
+}
+
+/* ── TIER BOUNDARY ───────────────────────────── */
+.boundary {
+  max-width: 900px;
+  margin: 0 auto 60px;
+  padding: 0 32px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+@media (max-width: 600px) {
+  .boundary { grid-template-columns: 1fr; }
+}
+
+.boundaryCard {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  display: block;
+  transition: all 0.2s;
+  background: var(--card-bg);
+}
+.boundaryCard:hover {
+  border-color: var(--border2);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+}
+
+.boundaryRight { text-align: right; }
+
+.boundaryEmoji { font-size: 28px; margin-bottom: 10px; display: block; }
+.boundaryDir {
+  font-size: 10px; font-weight: 700;
+  letter-spacing: 1px; text-transform: uppercase;
+  color: var(--muted); margin-bottom: 6px;
+}
+.boundaryName { font-size: 18px; font-weight: 700; color: var(--cream); margin-bottom: 4px; }
+.boundaryDesc { font-size: 12px; color: var(--muted); }
